@@ -9,11 +9,17 @@ Design
 The design of our project is built in three main components, we have a VGA block that initiates and runs the VGA component of the FPGA and we have a image generator block that allows us to draw to the screen through the FPGA and there is also our entity block which is where we wrote all of our code for the program. The entity block consists of all the inputs and outputs of the system necessary for our project to work. The entity block originally came with the VGA files but we had to change it to accommodate the extra inputs and outputs necessary for our code to work. This entity block is where we tie in the keyboard to the main program.
 
 Our final block diagram looks as follows:
+
 ![Block Diagram](https://github.com/fischejh/VHDL_Maze/blob/master/block.jpg)
+
 The first maze our program creates looks like this:
+
 ![Maze 1](https://github.com/fischejh/VHDL_Maze/blob/master/Maze1.jpeg)
+
 This maze requires you to get a key that is in the top right part of the maze to open the barrier gate blocking the exit. Once you have successfully retrieved the key and navigated to the goal you are automatically transferred to the next level which looks like this:
+
 ![Maze 2](https://github.com/fischejh/VHDL_Maze/blob/master/Maze2.jpeg)
+
 We wanted to incorporate a finish page and we completed and documented the code for it but time ran out before we were able to get it working without any bugs. The way the code is written it is easy to add new mazes, the program can hold up to 30 mazes or more if you change the vector setting of the room counter that initializes which maze you are playing.
 
 Contributions
