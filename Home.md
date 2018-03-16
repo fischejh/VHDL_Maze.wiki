@@ -24,7 +24,7 @@ We wanted to incorporate a finish page and we completed and documented the code 
 
 Contributions
 
-Our team consisted of three team members: Rick Hubbard, Austin Schaper and James Fischer.
+Our team consisted of three team members: <b>Rick Hubbard, Austin Schaper and James Fischer</b>.
 
 Each team member had various levels of coding ability and knowledge of VHDL but each contributed to the project in their own respective ways.
 
